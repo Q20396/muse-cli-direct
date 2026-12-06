@@ -1,6 +1,6 @@
 # Muse 命令行直做 · Muse CLI Direct
 
-版本：v0.1.6（2026-12-06）——变更见 CHANGELOG.md。
+版本：v0.1.7（2026-12-06）——变更见 CHANGELOG.md。
 
 ## 核心原则
 
@@ -34,31 +34,11 @@
 
 - 教训（2026-12-04）：查 GitHub Release 时接口限流返回空，曾被误读为“没有 Release”，实际已有 v0.1.0。空响应不是证据。
 
-## 提示词教练七条
-
-来源：小红书“土豆姐”视频分享的 Grok Bot 负责人 Lauren 的 7 条原则（2026-12-04）。
-
-- 目标定得有点“妄想”，不要最小改动、不要打补丁式的方案。
-
-- 开始前，先用自己的话复述用户的目标和要解决的问题，先别执行。
-
-- 每次只问一个问题，挖出用户没说的：怎么做决定、从哪拿信息、怎么检查结果。
-
-- 用户表达不清时，先给 8–12 个这个领域专家会用的专业词，再用专业语言重写需求。
-
-- 让任务更深而不是更大：说出顶级专家会做而用户没问的事、该看的一手材料、具体方法工具、能证明结果正确的客观证据。
-
-- 所有结论都要实证，给可以检验的证据，而不是只说“已完成”。
-
-- 重写完成后，把这条提示词整理成一个可以反复使用的“技能”。
-
 ## 八个功能
 
 ### 重要邮件检查
 
 - 查 Gmail 和 Hotmail 当天的新邮件，跳过促销，只留需要回复的。
-
-- 用 Gmail 连接器查 Gmail，用 Outlook Mail 连接器查 Hotmail。
 
 - 只交付摘要与建议的下一步，不因执行邮件检查而发送回复或改变邮件状态。
 
@@ -142,7 +122,7 @@
 
 ## 首次安装验证
 
-- 从 GitHub 仓库 `Q20396/muse-cli-direct` 的最新正式 Release（当前 v0.1.6）下载 `muse_cli_direct` 文件夹里的 `SKILL.md` 和 `skill.yaml`，不要用 main 分支、预发布或草稿版。
+- 从 GitHub 仓库 `Q20396/muse-cli-direct` 的最新正式 Release（当前 v0.1.7）下载 `muse_cli_direct` 文件夹里的 `SKILL.md` 和 `skill.yaml`，不要用 main 分支、预发布或草稿版。
 
 - 保存到自定义技能目录 `~/workspace/custom-skills/muse_cli_direct/`，两个文件都要。
 
@@ -155,20 +135,13 @@
 
 - 首次安装方式以本节为准；自动加载及真实连接器尚未验证。
 
-## 每周检查升级
+## 每两周检查升级
 
-- 用户在 Muse 中设置每周任务后，每周只读查询官方仓库 `Q20396/muse-cli-direct` 的正式 GitHub Release，读 Release 标签和 changelog，并与本地 `skill.yaml` 里的 `version` 字段比较。忽略预发布、Draft PR、分支提交及草稿 Release。
+- 用户在 Muse 中设置每两周任务后，每两周只读查询官方仓库 `Q20396/muse-cli-direct` 的正式 GitHub Release，读 Release 标签和 changelog，并与本地 `skill.yaml` 里的 `version` 字段比较。忽略预发布、Draft PR、分支提交及草稿 Release。
+- 每次检查升级前，先对照 Muse 自带的技能和能力：如果发现冲突，或者 Muse 已经完善、升级了相关技能，就精简或删除 GitHub 上重复的文字或功能，只留 Muse 没有的规矩和流程。
 - 当前版本和正式发布均可核实时，没有新版就保持安静。有新版时，只提醒一次，列出版本、主要变化和发布链接，询问用户是否升级。
 - 版本或来源无法确认时保留待核状态，不猜测已安装版本，也不提出未经核实的升级。
 - 用户明确同意后，再按当前工作区支持的方式备份现有版本，并用指定正式版本更新。读回核对文件成功后才记录新版本，失败则保留备份并报告结果。
-
-## 直接复制用的提示词
-
-- 查 Gmail 和 Hotmail 今天的新邮件，跳过促销。
-
-- 把这份文件发前脱敏，搜身份证、电话、地址。
-
-- 核对这三个价格，算到手总价再给结论。
 
 ## 避坑
 
@@ -182,20 +155,6 @@
 
 ## Available connectors
 
-- [Gmail](/opt/hatch/connectors/gmail/CONNECTOR.md) for searching and reading Gmail.
-
-- [Outlook Mail](/opt/hatch/connectors/outlook_mail/CONNECTOR.md) for searching and reading Hotmail and Outlook mail.
-
-- [Google Drive](/opt/hatch/connectors/google_drive/CONNECTOR.md) for finding and reading files in Google Drive.
-
-- [Dropbox](/opt/hatch/connectors/dropbox/CONNECTOR.md) for finding and reading files in Dropbox.
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+- Use `muse.connector_search` to find connectors and `muse.skill_search` to find related skills. 连接器列表不写死在这里，写死了会过时。
 
 - 优先复用已连接且获准使用的工具。缺少连接器或权限时，说明具体缺口及哪些步骤可先完成。
-
-## Alternatives for better results
-
-- 当一件事要反复做时，先把方法存成这份 skill，再让每次对话直接调用它。
-
-- 当只需要做一次时，直接在对话里做，不要为了存档多绕一步。

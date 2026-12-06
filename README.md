@@ -1,6 +1,6 @@
 # Muse CLI Direct
 
-当前版本：v0.1.3（2026-12-05）——变更见 CHANGELOG.md。
+当前版本：v0.1.7（2026-12-06）——变更见 CHANGELOG.md。
 
 Muse 的技能不是软件，只是一份给 AI 读的 Markdown 说明书。装技能就是复制文件夹，不用装别人写的包，Muse 直接调命令行，一样能做，还少一层风险。
 
@@ -17,7 +17,7 @@ Muse 的技能不是软件，只是一份给 AI 读的 Markdown 说明书。装�
 
 ## 安装
 
-从本仓库的最新正式 Release（当前 v0.1.3）下载 `muse_cli_direct` 文件夹里的 `SKILL.md` 和 `skill.yaml`，保存到自己的自定义技能目录 `~/workspace/custom-skills/muse_cli_direct/`。不要用 main 分支、预发布或草稿版。
+从本仓库的最新正式 Release（当前 v0.1.7）下载 `muse_cli_direct` 文件夹里的 `SKILL.md` 和 `skill.yaml`，保存到自己的自定义技能目录 `~/workspace/custom-skills/muse_cli_direct/`。不要用 main 分支、预发布或草稿版。
 
 装完按 `SKILL.md` 里「首次安装验证」一节自检，全部通过才算装好。
 
@@ -28,19 +28,24 @@ Muse 的技能不是软件，只是一份给 AI 读的 Markdown 说明书。装�
 - 邮箱账号：把示例里的 Gmail / Hotmail 账号换成自己的，查不到的邮箱就删掉对应那条。
 - 巡查节律和简报窗口：示例是每 10 分钟巡查、只在当地 09:00–21:30 发简报，按自己习惯改。
 - 水位文件：去重用的水位文件路径按自己工作区改。
-- 每周任务：想收到升级提醒，在 Muse 里另行设置每周任务；只更新 Skill 文件不会自动创建每周任务。
+- 每两周任务：想收到升级提醒，在 Muse 里另行设置每两周任务；只更新 Skill 文件不会自动创建每两周任务。
 
 ## 在 Meta Muse 中使用
 
 技能目录包含 `SKILL.md` 和 `skill.yaml`。在已有该目录的 Muse 工作区中，可以说：「请读取并按 `muse_cli_direct` 处理。」
 
-例如，客户来问周五能否交付。私人待办可以保留联系人姓名，方便你跟进；给团队的转发草稿只保留交付问题。草稿先在聊天里展示，对外发送须有明确授权。
-
 在一个 Muse 工作区中已确认手动读取新版，并用虚构资料验证邮件筛选、脱敏副本和记忆待处理清单。v0.1.1 起安装步骤已按「首次安装验证」写清；自动加载及真实连接器尚未验证。
 
-## 每周检查升级
+## 每两周检查升级
 
-如需提醒，可在 Muse 里设置每周任务：「每周按 `muse_cli_direct` 检查 GitHub 正式版本。只在发现新版时问我是否升级。」每周检查读最新正式 Release 的标签和 changelog，与本地 `skill.yaml` 里的 `version` 字段比对。手动导入时请记下对应的 Release 标签，便于比较。仅更新 Skill 文件不会创建每周任务。自动调度及提醒尚未实测。
+如需提醒，可在 Muse 里设置每两周任务：「每两周按 `muse_cli_direct` 检查 GitHub 正式版本。只在发现新版时问我是否升级。」每两周检查读最新正式 Release 的标签和 changelog，与本地 `skill.yaml` 里的 `version` 字段比对。手动导入时请记下对应的 Release 标签，便于比较。仅更新 Skill 文件不会创建每两周任务。自动调度及提醒尚未实测。
+
+## 怎么收到新版提醒
+
+GitHub 不知道谁下载了附件，没法主动推送；想收到新版提醒，用下面两个办法：
+
+- 仓库 Watch：打开本仓库页面，点右上角 Watch，选 Custom，只勾 Releases；有新正式版发布时 GitHub 会发邮件通知。也可以订阅发布动态：https://github.com/Q20396/muse-cli-direct/releases.atom
+- 每两周检查：在 Muse 里设每两周任务（见上一节），每两周读一次官方仓库的正式 Release，对比本地 `skill.yaml` 的版本，有新版只提醒一次。注意：只更新 Skill 文件不会自动创建每两周任务，得自己设。
 
 ## 避坑
 
