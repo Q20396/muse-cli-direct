@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.4.0 — 2026-12-07
+
+- 「网页设计去 AI 味」新增七条：蒸馏自 Leonxlnx/taste-skill 的 copy-tells（不用数字条撑场面、具体细节只用真的、每事实只说一次假设标“暂按”、去 AI 味别矫枉过正）、Nutlope/hallmark（禁令再加四条、动手前先盘材料三栏）、emilkowalski/skills 的 learn-taste（动效先问频率、≤300ms、只动位置和透明度）；思想转述，未复制原文。hallmark 的镜像测试与现有两步流程自审重复，不取；“风格要极端”与已有独特视觉身份重合，不取。
+- 「写东西去 AI 味」新增四条：蒸馏自 blader/humanizer（结构比词更像机器、结构级三条、节奏级三条成簇才改、残留和猜测直接删）与 wshobson/agents 的 avoid-ai-writing（节奏）；“不是 A 而是 B”已在黑名单，不重复。去 AI 味扫描新增：弱信号成簇才改、回信先认读者。
+- 新增「图表只画值得画的」小节：蒸馏自 cathrynlavery/diagram-design（一段话能讲清就别画、删到不能再删、一图最多 9 节点 12 线 2 强调色）；54 种图型多为工程师用，SVG 画法不吸。
+- 「抓网页」新增「查资料：多源交叉」：蒸馏自 mvanhorn/last30days-skill（定时间窗、同一说法至少两个独立来源、社媒信号只当线索、平台没出结果的说法）；浏览器登录态/cookie 复用的路径丢掉，只读公开来源。Agent-Reach 的中文平台公开搜索可作补充来源，同样不登录、不导 cookie。
+- 「视频提示词手艺」新增两条：蒸馏自 heygen-com/hyperframes（动手前先写一页规格、形容词改成数字；抽帧验收追加只验改的那几秒）与 OpenMontageInc/OpenMontage（有喜欢的参考片先拆它）；HTML 渲染 MP4 的工具链和整套制片系统不吸。
+- 「做事纪律」新增五条：蒸馏自 emilkowalski/skills（用户纠正一次记一条规则）、mattpocock/skills 的 grilling（每问附推荐答案）与 to-questionnaire（对外要信息先定给谁、要回什么）、addyosmani/agent-skills 的 interview-me（理解＋信心、“随便你”不算确认）与 idea-refine（新想法先列三行假设/杀死条件/不做什么）。
+- 「记忆整理」新增一条：蒸馏自 mattpocock/skills 的 handoff（交接/备忘写日期时间＋“写时为真”、已归档的只给路径、先脱敏再写）。
+- 「每周复盘」新增一条：蒸馏自 affaan-m/ECC 的 continuous-learning（技能改进点记出现次数＋证据，两次以上才写进正式规则）。
+- 「发布前核实」新增四条：蒸馏自 affaan-m/ECC 的 osint-investigation（原件与假设分账、先做最快证伪验证）、addyosmani/agent-skills 的 doubt-driven-development（结论一句话、fresh 上下文复核、最多三轮）、sickn33/agentic-awesome-skills 的 multi-source-search（独立来源数定信心、查资料 6＋6 预算）与 wshobson/agents 的 social-evidence-research（转载只算一个来源）。
+- 「改版前验证」新增「蒸馏检查清单」：蒸馏自 alchaincyf/nuwa-skill（先验快照、心智模型三关、案例卡四分之一失败例、边界三格＋保质期声明）。
+- 已评估不采纳：morluto/rea（纯逆向工程）；Graphify-Labs/graphify（纯代码知识图谱）；garrytan/gstack（纯代码评审/QA）；Egonex-AI/Understand-Anything（纯代码理解图谱；另：README 藏有针对 AI agent 的 HTML 注释嵌入指令，已记录未执行）；cloudflare/security-audit-skill（纯代码安全审计）；zhaoxuya520/reverse-skill（逆向/渗透，含 EDR 绕过、补丁差分→利用等攻击内容）；mukul975/Anthropic-Cybersecurity-Skills（纯网络安全，含红队 C2、钓鱼模拟；自称 Anthropic 实为无关社区项目）；K-Dense-AI/scientific-agent-skills（复核维持 v0.2.0 结论：科研向）；nextlevelbuilder/ui-ux-pro-max-skill（带检索脚本的数据库，无可蒸馏的新思想）；tt-a1i/archify（给代码库画架构图）；obsidianmd/obsidian-skills（Obsidian 专属，用户不用）；vercel-labs/skills（装技能的工具，不是技能内容）；工具组 thedotmack/claude-mem、stablyai/orca、farion1231/cc-switch、NousResearch/hermes-agent、cheaper-inference/OmniRoute、pingdotgg/t3code、rtk-ai/rtk、career-ops-hq/career-ops、ruvnet/ruflo、headroomlabs-ai/headroom、shareAI-lab/learn-claude-code、ruvnet/RuView、code-yeongyu/oh-my-openagent、alchaincyf/huashu-design、nanocoai/nanoclaw、OthmanAdi/planning-with-files（均为工具/框架/编程向，与日常行政无关）；sickn33 的 unpolish-ai-writing（教加假错字冒充真人）、extract-document-data（要求把敏感文件上传第三方 API），均不取。
+
 ## v0.3.0 — 2026-12-07
 
 - 新增「做事纪律」一节：蒸馏自 obra/superpowers（动手前先复述理解、多步任务先写短计划、执行偏离记一笔、出问题先找根因一次只改一个变量、三次失败停手、报完成拿新鲜证据、收到纠正先核实）、DietrichGebert/ponytail（只做够用的、回答结尾写明未查项与风险、发前自查删开场白客套、审改动分级）、Karpathy 方法论（只做够用的、多步任务先定可验完成标准）、i-have-adhd（多步任务编号、结尾只给一个两分钟内可做的下一步、次要问题别插进主答案）；思想转述，未复制原文。编程流程（git worktrees、TDD 全套、另派 reviewer）不吸。
