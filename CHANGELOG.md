@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.0 — 2026-12-07
+
+- 新增「做事纪律」一节：蒸馏自 obra/superpowers（动手前先复述理解、多步任务先写短计划、执行偏离记一笔、出问题先找根因一次只改一个变量、三次失败停手、报完成拿新鲜证据、收到纠正先核实）、DietrichGebert/ponytail（只做够用的、回答结尾写明未查项与风险、发前自查删开场白客套、审改动分级）、Karpathy 方法论（只做够用的、多步任务先定可验完成标准）、i-have-adhd（多步任务编号、结尾只给一个两分钟内可做的下一步、次要问题别插进主答案）；思想转述，未复制原文。编程流程（git worktrees、TDD 全套、另派 reviewer）不吸。
+- 「财务对账」新增两条：蒸馏自 marketingskills/analytics（算数要算不要目测：总数比率差额用脚本或表格从行数据算、第二种口径复核）与 attribution（归因只是方向不是真相：只认去重后的真实总数）。CRO/SEO/定价/冷邮件等卖方方法论不取（用户无网站、是买方不是卖方）。
+- 「每周复盘」新增两条：蒸馏自 alirezarezvani/claude-skills 的 weekly-review（GTD 三段式：先清、再对现、最后想新，具名下一步收尾，限时 60–90 分钟）与 anthropics/claude-plugins-official 的 receipts（只列有证据的交付，不估省了多少时间/多少钱）。该合集其余 400+ 技能多为编程/企业/团队管理向，不取；脚本类不装。
+- 「发布前核实」新增两条：蒸馏自 anthropics/skills 的 doc-coauthoring（长文/重要信函加读者测试）与 alirezarezvani/claude-skills 的 deepread（精读核验用主张—证据台账，置信度四档，不编数字）。Anthropic 官方库其余技能：docx/pdf/xlsx/pptx 均已被 Muse 自带 documents 技能涵盖，不加；mcp-builder、theme-factory、brand-guidelines、internal-comms、slack-gif-creator、web-artifacts-builder、webapp-testing、claude-api 均为编程向或与现有去 AI 味规则冲突，不取。
+- 「改版前验证」新增两条：蒸馏自 ponytail（加东西前先过梯子：现成→系统自带→已装的→最后才写最少的新东西；删比加好，SKILL.md 只留“为什么”）。本次自查：现有各行仍各有其位，无值得删的旧行，新增的“删比加好”作为以后刹车。
+- 已评估不采纳：Imbad0202/academic-research-skills（学术论文全流程，与用户无关）；Donchitos/Claude-Code-Game-Studios（游戏开发，无关）；elementalsouls/Claude-BugHunter（漏洞挖掘/红队，无关）；lemomo-ai/lemo-opuscar（电影风格，无关）；patch-gg/pixelfx（像素画，无关）；rehan-remade/universal-modder（游戏改装，无关）；anthropics/claude-plugins-official 其余 300+ 插件（编程/企业/厂商集成向；iMessage 等频道插件要直读消息库或跑常驻服务，不取）；marketingskills 的 copy-editing 七遍扫描（与已有 A/B/C 诊断＋三问关卡重复）、emails 序列（他写单封信不是自动化序列）、marketing-psychology 清单（通用思维工具，Muse 自带已能做到）。
+
 ## v0.2.0 — 2026-12-07
 
 - 「写东西去 AI 味」新增去 AI 味扫描工作流：蒸馏自 zenstory-ai/oh-story-claudecode 的 story-deslop（MIT，思想转述，未复制原文）——扫描定位→按授权改→复扫闭环（最多三轮、零命中才算过、改前备份）；补两类新信号（声音反差、陈词密度）；硬规则“不靠加微动作/材质穿搭/空镜摆设/硬造冲突伪装真人感”。网文术语和脚本不吸。
