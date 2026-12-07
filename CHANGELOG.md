@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.0 — 2026-12-07
+
+- 「写东西去 AI 味」新增去 AI 味扫描工作流：蒸馏自 zenstory-ai/oh-story-claudecode 的 story-deslop（MIT，思想转述，未复制原文）——扫描定位→按授权改→复扫闭环（最多三轮、零命中才算过、改前备份）；补两类新信号（声音反差、陈词密度）；硬规则“不靠加微动作/材质穿搭/空镜摆设/硬造冲突伪装真人感”。网文术语和脚本不吸。
+- 「写东西去 AI 味」新增拆自己旧稿（改稿前诊断）：蒸馏自同仓库 story-short-analyze——先抓一句话故事核、从读者体验反推手法、结论必附实证（没有就写“源文没有”）、提炼结构写明边界；用来拆科幻稿、小红书稿这类自己的旧稿。“付费卡点”“竖屏网感”等网文术语和长篇连载内容不吸。
+- 新增「改版前验证」（轻量版）：蒸馏自 Anthropic 官方技能库 skill-creator（思想转述）——每次改版写 2–3 条真实测试提示、有技能/无技能双路跑一遍对比再发布；description 写得比实际略 pushy 防漏触发；SKILL.md 保持 500 行以内，超了拆 references/。grader/benchmark 脚本全套不吸。
+- 已评估不采纳：jasonbitsmith/muse-skills（只有 README、无 SKILL.md，每条塞邀请码，还教导出登录 Cookie）；ScrapeCreators/social-media-research-skills（无小红书、依赖付费 API、绕平台 ToS）；K-Dense-AI/scientific-agent-skills（科研向，与用户无关，通用类已被 Muse 自带技能覆盖）；f/prompts.chat（提示词堆砌，用户不要）；Anthropic 官方库其余技能与 Muse 自带重复的按规则不加。
+
 ## v0.1.9 — 2026-12-07
 
 - 新增「写东西去 AI 味」：蒸馏自 Corey Haines 的 marketingskills/copywriting（MIT，方法论转述，未复制原文）——先诊断再动手（A/B/C）、从输入里读出品味、拆成命名单元再锁定、三问关卡（画面/可证伪/换位测试）、亮点只留一两处、改前自问“更好还是只是不同”、主张必须有据且被拒写明解锁条件、AI 味黑名单（对比揭示、否定清单、拖尾堆叠、自问自答、套话开头、短文案破折号）；接 LHE/InkOS 审稿流程（事实审稿用三问关卡，表达审稿用黑名单）。落地页结构、标题公式、CTA 公式不吸。
