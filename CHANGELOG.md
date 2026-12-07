@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.8 — 2026-12-07
+
+- 新增「网页设计去 AI 味」：蒸馏自 Anthropic 官方技能库 frontend-design 的方法论（思想转述，未复制原文）——设计主理人姿态、立足题材、Hero 与字体原则、三条排版禁令、5 种 AI 套路黑名单、两步流程（先出方案自审独特性再写代码）、克制与文案规则；Muse 的 artifact 只管搭建，不管设计审美。
+- 新增「视频提示词手艺」（短节）：通用手艺，与模型无关——定镜契约、参考图角色分配、分阶段脚本、写动作不写结果、肯定状态不用否定、CHARACTER FIRST、三段式、抽帧验收；Seedance 专属语法和模型路由表不适用，已丢掉。
+- 已评估不采纳：Parallel MCP（联网搜索·网页抓取）与 Muse 自带的 browser.search / browser.open 完全重叠，且要接第三方 MCP、多一个隐私面、免费额度限流，按 v0.1.7 的对照规则直接不加。
+
 ## v0.1.7 — 2026-12-06
 
 - 精简：对照 Muse 自带能力删冗余——删除「提示词教练七条」「直接复制用的提示词」「Alternatives for better results」三节；「Available connectors」不再写死 4 个连接器，改用 connector_search 现查；删邮件检查里复述连接器名字的一句；删 README 里跟本技能无关的周五交付例子。
