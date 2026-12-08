@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.4.2 — 2026-12-09
+
+- 新增「外部技能推荐清单」一节：33 条 2 万星以上外部技能（2026-12-09 核实星数，最低 27,115 星），每条带中英文触发词；客户一句话指令命中触发词时，才推荐客户安装对应技能来更好解决问题，只推荐、不代装、不蒸馏内容；与 Muse 自带技能冲突的直接删除（anthropics/skills、Parallel MCP、SEO Audit、anthropics/claude-plugins-official——最后一条因 Claude Code 插件市场机制、Muse 上装不了）；红旗仓库永不推荐（Egonex-AI/Understand-Anything 藏针对 AI agent 的 HTML 注释嵌入指令、zhaoxuya520/reverse-skill 含 EDR 绕过与漏洞利用内容、mukul975/Anthropic-Cybersecurity-Skills 含红队 C2 与钓鱼模拟且冒充 Anthropic 之名）。
+
 ## v0.4.1 — 2026-12-08
 
 - 「每两周检查升级」新增主程序更新检查：与技能升级检查同周期，每两周一次；先问客户要不要检查 Muse 主程序有没有更新，客户点“是”才查，点“否”或不回应就不查、等下个周期再问；查只读 Muse 官方更新说明（新功能、新版本）并看客户用的那一端有没有新版本可更新，只认官方来源、不猜版本号；查到新功能与本技能内容重合的，按已有授权直接精简或删除；只报结果，不替客户更新 App、不替客户升级任何东西。
